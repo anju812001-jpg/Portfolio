@@ -1,7 +1,7 @@
 # Anju Jacob – Portfolio: Marketing, Events & Controlling
 
 M.Sc. International Business Administration student at Europa-Universität Viadrina, looking for an **English-speaking working student role (Werkstudentin) in marketing, events & community, or controlling** in Berlin or remote.
-Available **20 hours a week from January 2027** · English C1 · German B1 in progress · Malayalam native
+Available **20 hours a week from January 2027** · English C1 · German B1 in progress 
 
 [LinkedIn](https://www.linkedin.com/in/anju-jacob-events) · anjujacob812001@gmail.com
 
