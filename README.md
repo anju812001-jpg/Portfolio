@@ -33,7 +33,7 @@ Available **20 hours a week from January 2027** · English C1 · German B1 in pr
 ## Skills
 **Marketing & events:** marketing communication · consumer behaviour · social media content planning · campaign KPIs & A/B testing · event planning, budgeting & risk management · community building
 **Controlling & finance:** budget vs. actual analysis · variance analysis · KPI reporting · cost accounting · break-even analysis · financial markets
-**Tools:** Excel (SUMIFS, conditional formatting, charts) · Python (pandas, matplotlib, scikit-learn) · Notion · MS Office · AI tools (Claude)
+**Tools:** Excel (SUMIFS, conditional formatting, charts) · Python (pandas, matplotlib, scikit-learn) · Notion · MS Office · Canva and CapCut (currently learning) · AI tools (Claude)
 
 ---
 <sub>Data notes: projects 01 and 03 use real public data. Projects 02, 04 and 05 use fictional businesses and simulated data, built to practise real controlling, marketing and event methods. Built with support from Claude (AI assistant).</sub>
