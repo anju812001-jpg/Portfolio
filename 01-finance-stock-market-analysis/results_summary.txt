@@ -1,0 +1,14 @@
+Period: 01/1990 to 12/2026 (36.9 years)
+Nominal price return (CAGR): 8.7%
+Average inflation (CPI):      2.7%
+Real price return (CAGR):     5.9%
+1,000 USD invested in 01/1990 grew to 21,784 USD (worth 8,212 USD in today's money)
+
+Biggest crashes (monthly data):
+  Dot-com crash: -44% fall, peak 08/2000, low 02/2003, back to old high 05/2007 (81 months)
+  Financial crisis: -51% fall, peak 10/2007, low 03/2009, back to old high 03/2013 (65 months)
+  COVID crash: -19% fall, peak 01/2020, low 03/2020, back to old high 08/2020 (7 months)
+  2022 rate-hike sell-off: -20% fall, peak 12/2021, low 10/2022, back to old high 12/2023 (24 months)
+
+CAPE (PE10) now: 38.3 | average since 1990: 27.4 | higher than 91% of months since 1990
+CAPE earnings yield now: 2.6% vs 10-year US bond yield 5.1% (gap -2.5 points; average gap since 1990 -0.4)

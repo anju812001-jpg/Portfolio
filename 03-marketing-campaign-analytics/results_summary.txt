@@ -1,0 +1,97 @@
+Contacts: 41,188 | Conversions 4,640 | Conversion rate 11.3%
+
+age_group (chi-square p = 1.0e-259):
+           contacts  conv_rate  lift_vs_avg
+age_group                                  
+17-24          1068      0.240        2.128
+25-34         13686      0.122        1.081
+35-44         13500      0.087        0.768
+45-54          8704      0.087        0.768
+55-64          3567      0.136        1.204
+65+             663      0.472        4.191
+
+job (chi-square p = 4.2e-199):
+               contacts  conv_rate  lift_vs_avg
+job                                            
+student             875      0.314        2.790
+retired            1720      0.252        2.240
+unemployed         1014      0.142        1.261
+admin.            10422      0.130        1.152
+management         2924      0.112        0.996
+unknown             330      0.112        0.995
+technician         6743      0.108        0.961
+self-employed      1421      0.105        0.931
+housemaid          1060      0.100        0.888
+entrepreneur       1456      0.085        0.756
+services           3969      0.081        0.722
+blue-collar        9254      0.069        0.612
+
+contact (chi-square p = 1.5e-189):
+           contacts  conv_rate  lift_vs_avg
+contact                                    
+cellular      26144      0.147        1.308
+telephone     15044      0.052        0.464
+
+poutcome (chi-square p = 0.0e+00):
+             contacts  conv_rate  lift_vs_avg
+poutcome                                     
+success          1373      0.651        5.780
+failure          4252      0.142        1.263
+nonexistent     35563      0.088        0.784
+
+month (chi-square p = 0.0e+00):
+       contacts  conv_rate  lift_vs_avg
+month                                  
+mar         546      0.505        4.487
+apr        2632      0.205        1.818
+may       13769      0.064        0.571
+jun        5318      0.105        0.933
+jul        7174      0.090        0.803
+aug        6178      0.106        0.941
+sep         570      0.449        3.987
+oct         718      0.439        3.894
+nov        4101      0.101        0.900
+dec         182      0.489        4.341
+
+Conversion by number of calls in this campaign (10 = 10+):
+       count   mean
+calls              
+1      17642  0.130
+2      10570  0.115
+3       5341  0.107
+4       2651  0.094
+5       1599  0.075
+6        979  0.077
+7        629  0.060
+8        400  0.042
+9        283  0.060
+10      1094  0.036
+Contacts with more than 5 calls: 8.2% of contacts, converting at 5.5%
+
+Conversion by 3-month Euribor level:
+              count   mean
+euribor_band              
+low (<1.5%)   13216  0.240
+mid            3885  0.079
+high (>4.5%)  24087  0.048
+
+Targeting model (logistic regression, no call duration): test AUC = 0.804
+Lift by decile (1 = customers the model ranks highest):
+        count  sum   mean  cum_share_of_conversions   lift
+decile                                                    
+1        1236  628  0.508                     0.451  4.510
+2        1236  273  0.221                     0.647  1.961
+3        1235  109  0.088                     0.726  0.783
+4        1236   76  0.061                     0.780  0.546
+5        1236   70  0.057                     0.830  0.503
+6        1235   59  0.048                     0.873  0.424
+7        1236   56  0.045                     0.913  0.402
+8        1235   39  0.032                     0.941  0.280
+9        1236   42  0.034                     0.971  0.302
+10       1236   40  0.032                     1.000  0.287
+Calling only the top 30% would reach 73% of all subscribers.
+
+Business case on test set (assumed 5 EUR per call, 120 EUR value per sale):
+  Call everyone : 12,357 calls, 1392 sales, cost per sale 44 EUR, net 105,255 EUR
+  Call top 30%  : 3,707 calls, 1010 sales, cost per sale 18 EUR, net 102,665 EUR
+  Break-even conversion rate = 4.2%. Best cut-off: call top 70% -> 8,650 calls, 1271 sales, cost per sale 34 EUR, net 109,270 EUR (+4,015 EUR vs calling everyone, 30% fewer calls)

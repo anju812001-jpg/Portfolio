@@ -1,0 +1,217 @@
+Branch,Month,MonthNo,Line,Budget,Actual
+Mitte,Jan,1,Revenue,52700,53182
+Mitte,Jan,1,Cost of goods,16864,16997
+Mitte,Jan,1,Staff costs,15810,16363
+Mitte,Jan,1,Rent,9500,9500
+Mitte,Jan,1,Energy,2600,2750
+Mitte,Jan,1,Marketing,1200,849
+Mitte,Feb,2,Revenue,52700,50641
+Mitte,Feb,2,Cost of goods,16864,16776
+Mitte,Feb,2,Staff costs,15810,16026
+Mitte,Feb,2,Rent,9500,9500
+Mitte,Feb,2,Energy,2600,2650
+Mitte,Feb,2,Marketing,1200,1046
+Mitte,Mar,3,Revenue,58900,60454
+Mitte,Mar,3,Cost of goods,18848,20420
+Mitte,Mar,3,Staff costs,17670,18047
+Mitte,Mar,3,Rent,9500,9500
+Mitte,Mar,3,Energy,2600,2769
+Mitte,Mar,3,Marketing,1200,1284
+Mitte,Apr,4,Revenue,62000,60402
+Mitte,Apr,4,Cost of goods,19840,20155
+Mitte,Apr,4,Staff costs,18600,18615
+Mitte,Apr,4,Rent,9500,9500
+Mitte,Apr,4,Energy,2600,2743
+Mitte,Apr,4,Marketing,1200,1191
+Mitte,May,5,Revenue,65100,64739
+Mitte,May,5,Cost of goods,20832,20923
+Mitte,May,5,Staff costs,19530,20398
+Mitte,May,5,Rent,9500,9500
+Mitte,May,5,Energy,2600,2636
+Mitte,May,5,Marketing,1200,1123
+Mitte,Jun,6,Revenue,65100,69620
+Mitte,Jun,6,Cost of goods,20832,23345
+Mitte,Jun,6,Staff costs,19530,20063
+Mitte,Jun,6,Rent,9500,9500
+Mitte,Jun,6,Energy,2600,2695
+Mitte,Jun,6,Marketing,1200,1278
+Mitte,Jul,7,Revenue,62000,70943
+Mitte,Jul,7,Cost of goods,19840,23123
+Mitte,Jul,7,Staff costs,18600,18781
+Mitte,Jul,7,Rent,9500,9500
+Mitte,Jul,7,Energy,2600,2567
+Mitte,Jul,7,Marketing,1200,1311
+Mitte,Aug,8,Revenue,58900,65607
+Mitte,Aug,8,Cost of goods,18848,21576
+Mitte,Aug,8,Staff costs,17670,17726
+Mitte,Aug,8,Rent,9500,9500
+Mitte,Aug,8,Energy,2600,2566
+Mitte,Aug,8,Marketing,1200,1317
+Mitte,Sep,9,Revenue,65100,71760
+Mitte,Sep,9,Cost of goods,20832,24070
+Mitte,Sep,9,Staff costs,19530,19661
+Mitte,Sep,9,Rent,9500,9500
+Mitte,Sep,9,Energy,2600,2676
+Mitte,Sep,9,Marketing,1200,1221
+Mitte,Oct,10,Revenue,65100,65527
+Mitte,Oct,10,Cost of goods,20832,22195
+Mitte,Oct,10,Staff costs,19530,20008
+Mitte,Oct,10,Rent,9500,9500
+Mitte,Oct,10,Energy,2600,3250
+Mitte,Oct,10,Marketing,1200,1322
+Mitte,Nov,11,Revenue,68200,68338
+Mitte,Nov,11,Cost of goods,21824,22749
+Mitte,Nov,11,Staff costs,20460,21128
+Mitte,Nov,11,Rent,9500,9500
+Mitte,Nov,11,Energy,2600,3250
+Mitte,Nov,11,Marketing,1200,938
+Mitte,Dec,12,Revenue,74400,73686
+Mitte,Dec,12,Cost of goods,23808,23970
+Mitte,Dec,12,Staff costs,22320,22481
+Mitte,Dec,12,Rent,9500,9500
+Mitte,Dec,12,Energy,2600,3250
+Mitte,Dec,12,Marketing,1200,1150
+Kreuzberg,Jan,1,Revenue,40800,42630
+Kreuzberg,Jan,1,Cost of goods,13056,13699
+Kreuzberg,Jan,1,Staff costs,12240,12722
+Kreuzberg,Jan,1,Rent,7200,7200
+Kreuzberg,Jan,1,Energy,2600,2477
+Kreuzberg,Jan,1,Marketing,1200,1140
+Kreuzberg,Feb,2,Revenue,40800,40999
+Kreuzberg,Feb,2,Cost of goods,13056,13770
+Kreuzberg,Feb,2,Staff costs,12240,12659
+Kreuzberg,Feb,2,Rent,7200,7200
+Kreuzberg,Feb,2,Energy,2600,2735
+Kreuzberg,Feb,2,Marketing,1200,1137
+Kreuzberg,Mar,3,Revenue,45600,44968
+Kreuzberg,Mar,3,Cost of goods,14592,15225
+Kreuzberg,Mar,3,Staff costs,13680,13901
+Kreuzberg,Mar,3,Rent,7200,7200
+Kreuzberg,Mar,3,Energy,2600,2519
+Kreuzberg,Mar,3,Marketing,1200,996
+Kreuzberg,Apr,4,Revenue,48000,46676
+Kreuzberg,Apr,4,Cost of goods,15360,15635
+Kreuzberg,Apr,4,Staff costs,14400,14729
+Kreuzberg,Apr,4,Rent,7200,7200
+Kreuzberg,Apr,4,Energy,2600,2724
+Kreuzberg,Apr,4,Marketing,1200,1123
+Kreuzberg,May,5,Revenue,50400,50640
+Kreuzberg,May,5,Cost of goods,16128,17028
+Kreuzberg,May,5,Staff costs,15120,15329
+Kreuzberg,May,5,Rent,7200,7200
+Kreuzberg,May,5,Energy,2600,2700
+Kreuzberg,May,5,Marketing,1200,1081
+Kreuzberg,Jun,6,Revenue,50400,49851
+Kreuzberg,Jun,6,Cost of goods,16128,16261
+Kreuzberg,Jun,6,Staff costs,15120,15061
+Kreuzberg,Jun,6,Rent,7200,7200
+Kreuzberg,Jun,6,Energy,2600,2703
+Kreuzberg,Jun,6,Marketing,1200,1116
+Kreuzberg,Jul,7,Revenue,48000,48018
+Kreuzberg,Jul,7,Cost of goods,15360,16077
+Kreuzberg,Jul,7,Staff costs,14400,14817
+Kreuzberg,Jul,7,Rent,7200,7200
+Kreuzberg,Jul,7,Energy,2600,2721
+Kreuzberg,Jul,7,Marketing,1200,1182
+Kreuzberg,Aug,8,Revenue,45600,45021
+Kreuzberg,Aug,8,Cost of goods,14592,14821
+Kreuzberg,Aug,8,Staff costs,13680,13492
+Kreuzberg,Aug,8,Rent,7200,7200
+Kreuzberg,Aug,8,Energy,2600,2502
+Kreuzberg,Aug,8,Marketing,1200,962
+Kreuzberg,Sep,9,Revenue,50400,48892
+Kreuzberg,Sep,9,Cost of goods,16128,16330
+Kreuzberg,Sep,9,Staff costs,15120,15149
+Kreuzberg,Sep,9,Rent,7200,7200
+Kreuzberg,Sep,9,Energy,2600,2613
+Kreuzberg,Sep,9,Marketing,1200,1434
+Kreuzberg,Oct,10,Revenue,50400,49861
+Kreuzberg,Oct,10,Cost of goods,16128,16822
+Kreuzberg,Oct,10,Staff costs,15120,15140
+Kreuzberg,Oct,10,Rent,7200,7200
+Kreuzberg,Oct,10,Energy,2600,3250
+Kreuzberg,Oct,10,Marketing,1200,1163
+Kreuzberg,Nov,11,Revenue,52800,51295
+Kreuzberg,Nov,11,Cost of goods,16896,16753
+Kreuzberg,Nov,11,Staff costs,15840,16423
+Kreuzberg,Nov,11,Rent,7200,7200
+Kreuzberg,Nov,11,Energy,2600,3250
+Kreuzberg,Nov,11,Marketing,1200,889
+Kreuzberg,Dec,12,Revenue,57600,58351
+Kreuzberg,Dec,12,Cost of goods,18432,19394
+Kreuzberg,Dec,12,Staff costs,17280,17420
+Kreuzberg,Dec,12,Rent,7200,7200
+Kreuzberg,Dec,12,Energy,2600,3250
+Kreuzberg,Dec,12,Marketing,1200,940
+Friedrichshain,Jan,1,Revenue,34850,34925
+Friedrichshain,Jan,1,Cost of goods,11152,11340
+Friedrichshain,Jan,1,Staff costs,10455,10713
+Friedrichshain,Jan,1,Rent,6400,6400
+Friedrichshain,Jan,1,Energy,2600,2654
+Friedrichshain,Jan,1,Marketing,1200,1488
+Friedrichshain,Feb,2,Revenue,34850,34600
+Friedrichshain,Feb,2,Cost of goods,11152,11064
+Friedrichshain,Feb,2,Staff costs,10455,10702
+Friedrichshain,Feb,2,Rent,6400,6400
+Friedrichshain,Feb,2,Energy,2600,2675
+Friedrichshain,Feb,2,Marketing,1200,1445
+Friedrichshain,Mar,3,Revenue,38950,39926
+Friedrichshain,Mar,3,Cost of goods,12464,13318
+Friedrichshain,Mar,3,Staff costs,11685,12261
+Friedrichshain,Mar,3,Rent,6400,6400
+Friedrichshain,Mar,3,Energy,2600,2528
+Friedrichshain,Mar,3,Marketing,1200,1085
+Friedrichshain,Apr,4,Revenue,41000,39860
+Friedrichshain,Apr,4,Cost of goods,13120,12999
+Friedrichshain,Apr,4,Staff costs,12300,12207
+Friedrichshain,Apr,4,Rent,6400,6400
+Friedrichshain,Apr,4,Energy,2600,2718
+Friedrichshain,Apr,4,Marketing,1200,1160
+Friedrichshain,May,5,Revenue,43050,35984
+Friedrichshain,May,5,Cost of goods,13776,11509
+Friedrichshain,May,5,Staff costs,12915,13254
+Friedrichshain,May,5,Rent,6400,6400
+Friedrichshain,May,5,Energy,2600,2739
+Friedrichshain,May,5,Marketing,1200,1559
+Friedrichshain,Jun,6,Revenue,43050,41647
+Friedrichshain,Jun,6,Cost of goods,13776,13916
+Friedrichshain,Jun,6,Staff costs,12915,12918
+Friedrichshain,Jun,6,Rent,6400,6400
+Friedrichshain,Jun,6,Energy,2600,2430
+Friedrichshain,Jun,6,Marketing,1200,1248
+Friedrichshain,Jul,7,Revenue,41000,35080
+Friedrichshain,Jul,7,Cost of goods,13120,11431
+Friedrichshain,Jul,7,Staff costs,12300,12395
+Friedrichshain,Jul,7,Rent,6400,6400
+Friedrichshain,Jul,7,Energy,2600,2637
+Friedrichshain,Jul,7,Marketing,1200,1392
+Friedrichshain,Aug,8,Revenue,38950,34460
+Friedrichshain,Aug,8,Cost of goods,12464,11317
+Friedrichshain,Aug,8,Staff costs,11685,11677
+Friedrichshain,Aug,8,Rent,6400,6400
+Friedrichshain,Aug,8,Energy,2600,2478
+Friedrichshain,Aug,8,Marketing,1200,1112
+Friedrichshain,Sep,9,Revenue,43050,37815
+Friedrichshain,Sep,9,Cost of goods,13776,13147
+Friedrichshain,Sep,9,Staff costs,12915,13207
+Friedrichshain,Sep,9,Rent,6400,6400
+Friedrichshain,Sep,9,Energy,2600,2754
+Friedrichshain,Sep,9,Marketing,1200,1110
+Friedrichshain,Oct,10,Revenue,43050,36354
+Friedrichshain,Oct,10,Cost of goods,13776,11646
+Friedrichshain,Oct,10,Staff costs,12915,12986
+Friedrichshain,Oct,10,Rent,6400,6400
+Friedrichshain,Oct,10,Energy,2600,3250
+Friedrichshain,Oct,10,Marketing,1200,1583
+Friedrichshain,Nov,11,Revenue,45100,38577
+Friedrichshain,Nov,11,Cost of goods,14432,13054
+Friedrichshain,Nov,11,Staff costs,13530,13556
+Friedrichshain,Nov,11,Rent,6400,6400
+Friedrichshain,Nov,11,Energy,2600,3250
+Friedrichshain,Nov,11,Marketing,1200,1368
+Friedrichshain,Dec,12,Revenue,49200,43864
+Friedrichshain,Dec,12,Cost of goods,15744,14406
+Friedrichshain,Dec,12,Staff costs,14760,15043
+Friedrichshain,Dec,12,Rent,6400,6400
+Friedrichshain,Dec,12,Energy,2600,3250
+Friedrichshain,Dec,12,Marketing,1200,1082
