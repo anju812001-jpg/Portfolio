@@ -62,6 +62,6 @@ As an international student in Germany, I know how hard it is to get a first wor
 5. Send a 4-week follow-up survey to measure the real outcome: interviews and jobs.
 
 ## What I learned
-_[Add 2–3 sentences in your own words: e.g. link to leading 240 volunteer hours with NSS and planning a 7-day camp for about 100 students, and your Notion AI-meetup plan.]_
+I learned that a good event is planned around what the guests really need. For international students like me, that means real conversations with startups, so I chose speed-meetings instead of a long panel. Small details also matter a lot: a small ticket fee helps against no-shows, and GDPR for photos and guest lists has to be planned early. This reminded me of leading the NSS camp for almost 100 students in India. Next time I would keep fewer talks and give people more time to network.
 
 Built with help from Claude (AI assistant) for structure and code; event concept and decisions reviewed and explained by me.

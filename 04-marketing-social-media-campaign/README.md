@@ -73,6 +73,6 @@ In [project 02](../02-controlling-budget-vs-actual/), controlling found that the
 The uplift is measured against the pre-campaign level. A stronger method is to compare with a control branch that had no campaign, such as Kreuzberg (difference-in-differences), to separate the campaign effect from seasonality. All results data is simulated; the business and brand are fictional.
 
 ## What I learned
-_[Add 2–3 sentences in your own words: e.g. link to Marketing Communication and Consumer Behaviour at Viadrina and the HubSpot course.]_
+I learned that real people work better than perfect product photos. The Reel with the bakers at 5 a.m. got many more clicks than the photo, which fits what I studied in Consumer Behaviour and Marketing Communication at Viadrina. I also learned to be honest when a result misses the target: the coupon codes did not show the full effect, because many new customers came without using a code. Next time I would plan better tracking from the first day, for example with a stamp card.
 
 Built with help from Claude (AI assistant) for code and structure; strategy and analysis reviewed and explained by me.
