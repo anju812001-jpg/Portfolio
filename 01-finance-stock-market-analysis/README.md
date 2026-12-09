@@ -46,7 +46,7 @@ Run it: `pip install pandas matplotlib` then `python analysis.py`
 Monthly average prices hide intra-month lows (e.g. the daily COVID fall was about −34%). Returns are price only, without dividends. This is an analysis exercise, not investment advice.
 
 ## What I learned
-In the Yale Financial Markets course, taught by Robert Shiller, I learned about risk, inflation, bubbles and his CAPE valuation ratio. In this project I tested those ideas on his own S&P 500 dataset, using the data-handling and descriptive analysis skills from my Data Analysis course at Viadrina (1.3). The biggest lesson was how much inflation matters: almost a third of the nominal return disappeared, and crashes can take five to seven years to recover from.
+In the Yale Financial Markets course, taught by Robert Shiller, I learned about risk, inflation, bubbles and his CAPE valuation ratio. In this project I tested those ideas on his own S&P 500 dataset, using the data-handling and descriptive analysis skills from my Data Analysis course at Viadrina . The biggest lesson was how much inflation matters: almost a third of the nominal return disappeared, and crashes can take five to seven years to recover from.
 
 I also learned to be careful with conclusions. A high CAPE says US stocks are expensive and points to more modest long-term returns, but it is not a timing tool: the market stayed "expensive" for most of 2017–2021 and kept rising. So I would not say "don't invest now". I would say: expect lower future returns, diversify beyond US stocks, and invest regularly over time instead of all at once.
 
