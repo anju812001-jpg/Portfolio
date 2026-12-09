@@ -74,6 +74,6 @@ The result: **30% fewer calls, a 23% lower cost per sale and higher net value.**
 - Detailed tables: [`results_segments.xlsx`](results_segments.xlsx), [`results_targeting_deciles.csv`](results_targeting_deciles.csv), [`results_cutoff.csv`](results_cutoff.csv), [`results_summary.txt`](results_summary.txt).
 
 ## What I learned
-The most useful thing I learned is that good marketing is also about knowing whom not to contact. When the weakest 30% of customers were skipped, the bank saved a lot of calls and still kept most of the sales. I also learned that some data looks helpful but is a trap: call duration is only known after the call, so I left it out. This project uses what I learned in Data Analysis (1.3) and Consumer Behaviour at Viadrina.
+The most useful thing I learned is that good marketing is also about knowing whom not to contact. When the weakest 30% of customers were skipped, the bank saved a lot of calls and still kept most of the sales. I also learned that some data looks helpful but is a trap: call duration is only known after the call, so I left it out. This project uses what I learned in Data Analysis and Consumer Behaviour at Viadrina.
 
 Built with help from Claude (AI assistant) for code and structure; analysis reviewed and explained by me.
