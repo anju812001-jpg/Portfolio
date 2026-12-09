@@ -8,6 +8,6 @@
 
 **Link:** [View the Notion plan](https://hip-asteroid-594.notion.site/AI-Community-Meetup-Sample-Event-Plan-42742c974dff805991c1cb3f675cbb15)
 
-**What I learned:** [Add 2–3 sentences in your own words, e.g. what was hardest to plan and what you would do differently.]
+**What I learned:** A clear run sheet with times and owners makes the event day much calmer, because everyone knows what to do and when. Planning this reminded me of leading the NSS camp for almost 100 students in India, where good planning made everything easier. Next time I want to test the plan with a real small meetup and collect feedback from the guests.
 
 Tools: Notion, Claude (for guidance and drafting)
