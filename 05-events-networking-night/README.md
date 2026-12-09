@@ -1,6 +1,6 @@
 # "Connect Berlin": Networking Night for International Students x Startups – Full Event Plan & Evaluation
 
-**Area:** Events & community management · **Tools:** Excel, Python (pandas), Luma (registration), Canva, Google Forms (survey) · **Data:** the plan is complete; registration and survey results are simulated for practice
+**Area:** Events & community management · **Tools:** Excel, Python (pandas); Luma (registration) and Google Forms (survey) planned for the real event · **Data:** the plan is complete; registration and survey results are simulated for practice
 
 ## Why this event
 As an international student in Germany, I know how hard it is to get a first working-student job without German contacts. Meanwhile, Berlin startups need English-speaking talent but rarely meet students outside job portals.

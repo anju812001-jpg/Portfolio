@@ -6,7 +6,7 @@
 The fictional bakery-café chain "Korn & Krume" has three Berlin branches (Mitte, Kreuzberg, Friedrichshain) and missed its profit target for 2026. Management asks controlling:
 **Where did we lose the money, why, and what should we do in 2027?**
 
-I chose this setting because I have worked in a BackWerk bakery for two years, so I know the cost drivers first-hand: goods and waste, staff hours, rent and energy.
+I chose this setting because I have worked in a BackWerk bakery in Berlin since 2024, so I know the cost drivers first-hand: goods and waste, staff hours, rent and energy.
 
 ## Deliverable
 [`budget_vs_actual_2026.xlsx`](budget_vs_actual_2026.xlsx), a monthly controlling report with live formulas:

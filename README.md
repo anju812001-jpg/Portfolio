@@ -14,14 +14,17 @@ Available **20 hours a week from January 2027** · English C1 · German B1 in pr
 | 01 | [Stock market, inflation & valuation analysis](01-finance-stock-market-analysis/) | Finance | 37 years of real S&P 500 data: real returns, crash recovery times, CAPE valuation, stocks vs. bonds | Python, pandas |
 | 02 | [Budget vs. actual variance analysis](02-controlling-budget-vs-actual/) | Controlling | Monthly Soll-Ist report for a 3-branch café chain: P&L variances, volume vs. price effects, KPIs, break-even, management summary | Excel, Python |
 | 03 | [Marketing campaign analytics](03-marketing-campaign-analytics/) | Marketing analytics | 41,188 real campaign contacts: segment analysis, contact strategy, targeting model (AUC 0.80), cost per sale −23% | Python, scikit-learn |
-| 04 | ["Back to the Kiez" social media campaign](04-marketing-social-media-campaign/) | Marketing & social media | Full 8-week campaign: personas, SMART goals, €3k budget, 48-post content calendar, A/B test, ROI report | Excel, Python, Canva |
-| 05 | ["Connect Berlin" networking night](05-events-networking-night/) | Events & community | 120-guest event: Gantt plan, budget, run sheet, risk register, sponsor packages, NPS survey analysis | Excel, Python, Luma |
+| 04 | ["Back to the Kiez" social media campaign](04-marketing-social-media-campaign/) | Marketing & social media | Full 8-week campaign: personas, SMART goals, €3k budget, 48-post content calendar, A/B test, ROI report | Excel, Python |
+| 05 | ["Connect Berlin" networking night](05-events-networking-night/) | Events & community | 120-guest event: Gantt plan, budget, run sheet, risk register, sponsor packages, NPS survey analysis | Excel, Python |
 | 06 | [AI community meetup – event plan](06-ai-meetup-notion-event-plan/) | Events & community | Complete event plan built in Notion: run sheet, RSVP tracking, budget, risks | Notion |
+
+**How to look at the projects:** click a project folder to read its summary and see the charts. Excel files open with the "Download raw file" button.
 
 **How the projects connect:** in project 02, controlling finds that one café branch lost 10% of its customers. Project 04 is the marketing campaign that wins them back, measured with the same numbers. Projects 05 and 06 show how I plan community events from idea to evaluation. Projects 01 and 03 apply data analysis to real public datasets.
 
 ## Certificates
 - Financial Markets (with honors), Yale University via Coursera, 08/2022 – [verify](https://coursera.org/verify/XU7CKVP357AQ)
+- Inbound Marketing Certification, HubSpot Academy – in progress, expected 12/2026
 
 ## Education
 - **M.Sc. International Business Administration**, Europa-Universität Viadrina, 04/2024 – expected 2028. Best grades: Business Simulation on Strategic Management (1.3), Data Analysis (1.3)
@@ -30,7 +33,7 @@ Available **20 hours a week from January 2027** · English C1 · German B1 in pr
 ## Skills
 **Marketing & events:** marketing communication · consumer behaviour · social media content planning · campaign KPIs & A/B testing · event planning, budgeting & risk management · community building
 **Controlling & finance:** budget vs. actual analysis · variance analysis · KPI reporting · cost accounting · break-even analysis · financial markets
-**Tools:** Excel (SUMIFS, conditional formatting, charts) · Python (pandas, matplotlib, scikit-learn) · Notion · Canva · MS Office · AI tools (Claude)
+**Tools:** Excel (SUMIFS, conditional formatting, charts) · Python (pandas, matplotlib, scikit-learn) · Notion · MS Office · AI tools (Claude)
 
 ---
 <sub>Data notes: projects 01 and 03 use real public data. Projects 02, 04 and 05 use fictional businesses and simulated data, built to practise real controlling, marketing and event methods. Built with support from Claude (AI assistant).</sub>

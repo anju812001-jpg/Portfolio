@@ -6,7 +6,7 @@
 What did a long-term stock investor really earn after inflation, how painful were the big crashes, and is the market expensive today?
 
 ## Data
-Robert Shiller's monthly S&P 500 dataset (price, earnings, dividends, CPI, 10-year bond yield, CAPE), from [github.com/datasets/s-and-p-500](https://github.com/datasets/s-and-p-500). Saved in [`data/sp500_monthly.csv`](data/sp500_monthly.csv). I used 01/1990 to 12/2026.
+Robert Shiller's monthly S&P 500 dataset (price, earnings, dividends, CPI, 10-year bond yield, CAPE), from [github.com/datasets/s-and-p-500](https://github.com/datasets/s-and-p-500). Saved in [`data/sp500_monthly.csv`](data/sp500_monthly.csv). I used 01/1990 to 12/2026 (December 2026 is the newest month and not complete yet).
 
 ## What I did
 1. Calculated nominal and inflation-adjusted annual growth (CAGR).

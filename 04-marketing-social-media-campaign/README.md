@@ -1,6 +1,6 @@
 # "Back to the Kiez": Local Social Media Campaign Plan & Results Report
 
-**Area:** Marketing / social media / community · **Tools:** Excel, Python (pandas, SciPy), Canva, Instagram & TikTok Ads (planned) · **Data:** campaign plan is complete; results are simulated for practice
+**Area:** Marketing / social media / community · **Tools:** Excel, Python (pandas, SciPy); Canva and Instagram & TikTok Ads planned for the real campaign · **Data:** campaign plan is complete; results are simulated for practice
 
 ## Situation
 In [project 02](../02-controlling-budget-vs-actual/), controlling found that the Friedrichshain branch of the (fictional) bakery-café chain **Korn & Krume** lost about 10% of its customers from May 2026. Road works outside the shop reduced walk-in traffic, and the branch missed its profit plan by 39 k€.
