@@ -37,4 +37,4 @@ Available **20 hours a week from January 2027** · English C1 · German B1 in pr
 **Tools:** Excel (SUMIFS, conditional formatting, charts) · Python (pandas, matplotlib, scikit-learn) · Notion · MS Office · Canva and CapCut (currently learning) · AI tools (Claude)
 
 ---
-<sub>Data notes: projects 01 and 03 use real public data. Projects 02, 04 and 05 use fictional businesses and simulated data, built to practise real controlling, marketing and event methods. Built with support from Claude (AI assistant).</sub>
+<sub>Data notes: projects 01, 03 and 07 use real public data. Projects 02, 04 and 05 use fictional businesses and simulated data, built to practise real controlling, marketing and event methods. Built with support from Claude (AI assistant).</sub>
