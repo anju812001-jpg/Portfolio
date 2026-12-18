@@ -1,0 +1,47 @@
+source,year,region,technology,metric,low,high,unit,where_in_source
+Fraunhofer ISE 2018,2018,Germany,Solar PV (utility-scale),CAPEX,600,800,EUR/kW,"Table 1 (PV >2 MWp)"
+Fraunhofer ISE 2018,2018,Germany,Onshore wind,CAPEX,1500,2000,EUR/kW,Table 1
+Fraunhofer ISE 2021,2021,Germany,Solar PV (utility-scale),CAPEX,530,800,EUR/kW,"Table 1 (PV >1 MWp)"
+Fraunhofer ISE 2021,2021,Germany,Onshore wind,CAPEX,1400,2000,EUR/kW,Table 1
+Fraunhofer ISE 2021,2021,Germany,Battery storage (utility-scale),CAPEX,500,700,EUR/kWh,"Table 1 (battery with utility PV, 3:2)"
+Fraunhofer ISE 2024,2024,Germany,Solar PV (utility-scale),CAPEX,700,900,EUR/kW,"Table 1, p. 11 (PV >1 MWp)"
+Fraunhofer ISE 2024,2024,Germany,Onshore wind,CAPEX,1300,1900,EUR/kW,"Table 1, p. 11"
+Fraunhofer ISE 2024,2024,Germany,Battery storage (utility-scale),CAPEX,400,600,EUR/kWh,"Table 1, p. 11 (battery with utility PV, 3:2)"
+Fraunhofer ISE 2018,2018,Germany,Solar PV (utility-scale),LCOE,3.71,6.77,EUR ct/kWh,Section 4 (south + north Germany)
+Fraunhofer ISE 2018,2018,Germany,Onshore wind,LCOE,3.99,8.23,EUR ct/kWh,Summary
+Fraunhofer ISE 2021,2021,Germany,Solar PV (utility-scale),LCOE,3.12,5.70,EUR ct/kWh,Summary
+Fraunhofer ISE 2021,2021,Germany,Onshore wind,LCOE,3.94,8.29,EUR ct/kWh,Summary
+Fraunhofer ISE 2024,2024,Germany,Solar PV (utility-scale),LCOE,4.1,6.9,EUR ct/kWh,p. 17-18
+Fraunhofer ISE 2024,2024,Germany,Onshore wind,LCOE,4.3,9.2,EUR ct/kWh,p. 2 and 18
+Fraunhofer ISE 2024,2024,Germany,Solar PV + battery (utility-scale),LCOE,6.0,10.8,EUR ct/kWh,p. 18
+Fraunhofer ISE 2024,2024,Germany,Offshore wind,LCOE,5.5,10.3,EUR ct/kWh,p. 2 and 18
+Fraunhofer ISE 2024,2024,Germany,Gas (CCGT),LCOE,10.9,18.1,EUR ct/kWh,p. 2 and 18
+Fraunhofer ISE 2024,2024,Germany,Lignite,LCOE,15.1,25.7,EUR ct/kWh,p. 2 and 18
+Fraunhofer ISE 2024,2024,Germany,Hard coal,LCOE,17.3,29.3,EUR ct/kWh,p. 2 and 18
+Fraunhofer ISE 2024,2024,Germany,Gas turbine (peaker),LCOE,15.4,32.6,EUR ct/kWh,p. 2 and 18
+Fraunhofer ISE 2024,2024,Germany,Nuclear,LCOE,13.6,49.0,EUR ct/kWh,p. 2 and 18
+Fraunhofer ISE 2018,2018,Germany,Solar PV (utility-scale),Real WACC,2.1,2.1,%,Table 2
+Fraunhofer ISE 2018,2018,Germany,Onshore wind,Real WACC,2.5,2.5,%,Table 2
+Fraunhofer ISE 2021,2021,Germany,Solar PV (utility-scale),Real WACC,2.5,2.5,%,Table 2
+Fraunhofer ISE 2021,2021,Germany,Onshore wind,Real WACC,2.96,2.96,%,Table 2
+Fraunhofer ISE 2024,2024,Germany,Solar PV (utility-scale),Real WACC,3.5,3.5,%,"Table 3, p. 14"
+Fraunhofer ISE 2024,2024,Germany,Onshore wind,Real WACC,3.9,3.9,%,"Table 3, p. 14"
+IRENA 2025,2010,World,Solar PV (utility-scale),CAPEX,5283,5283,USD/kW,"Summary, Table S1 (total installed cost)"
+IRENA 2025,2024,World,Solar PV (utility-scale),CAPEX,691,691,USD/kW,"Summary, Table S1"
+IRENA 2025,2010,World,Onshore wind,CAPEX,2324,2324,USD/kW,"Summary, Table S1"
+IRENA 2025,2024,World,Onshore wind,CAPEX,1041,1041,USD/kW,"Summary, Table S1"
+IRENA 2025,2010,World,Battery storage (utility-scale),CAPEX,2571,2571,USD/kWh,Summary (BESS total installed cost)
+IRENA 2025,2024,World,Battery storage (utility-scale),CAPEX,192,192,USD/kWh,Summary
+IRENA 2025,2010,World,Solar PV (utility-scale),LCOE,41.7,41.7,USD ct/kWh,"Summary, Table S1"
+IRENA 2025,2024,World,Solar PV (utility-scale),LCOE,4.3,4.3,USD ct/kWh,"Summary, Table S1"
+IRENA 2025,2010,World,Onshore wind,LCOE,11.3,11.3,USD ct/kWh,"Summary, Table S1"
+IRENA 2025,2024,World,Onshore wind,LCOE,3.4,3.4,USD ct/kWh,"Summary, Table S1"
+IRENA 2025,2010,World,Solar PV (utility-scale),Capacity factor,15,15,%,"Summary, Table S1"
+IRENA 2025,2024,World,Solar PV (utility-scale),Capacity factor,17,17,%,"Summary, Table S1"
+IRENA 2025,2010,World,Onshore wind,Capacity factor,27,27,%,"Summary, Table S1"
+IRENA 2025,2024,World,Onshore wind,Capacity factor,34,34,%,"Summary, Table S1"
+BNEF 2025,2010,World,Li-ion battery pack (all uses),Pack price,1474,1474,USD/kWh,"Battery price survey, Dec 2025 (real 2025 USD)"
+BNEF 2025,2023,World,Li-ion battery pack (all uses),Pack price,139,139,USD/kWh,"Battery price survey, Dec 2025"
+BNEF 2025,2024,World,Li-ion battery pack (all uses),Pack price,115,115,USD/kWh,"Battery price survey, Dec 2025"
+BNEF 2025,2025,World,Li-ion battery pack (all uses),Pack price,108,108,USD/kWh,"Battery price survey, Dec 2025"
+BNEF 2025,2025,World,Li-ion battery pack (stationary storage),Pack price,70,70,USD/kWh,"Battery price survey, Dec 2025 (-45% vs 2024)"

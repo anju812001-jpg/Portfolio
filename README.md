@@ -17,10 +17,11 @@ Available **20 hours a week from January 2027** · English C1 · German B1 in pr
 | 04 | ["Back to the Kiez" social media campaign](04-marketing-social-media-campaign/) | Marketing & social media | Full 8-week campaign: personas, SMART goals, €3k budget, 48-post content calendar, A/B test, ROI report | Excel, Python |
 | 05 | ["Connect Berlin" networking night](05-events-networking-night/) | Events & community | 120-guest event: Gantt plan, budget, run sheet, risk register, sponsor packages, NPS survey analysis | Excel, Python |
 | 06 | [AI community meetup – event plan](06-ai-meetup-notion-event-plan/) | Events & community | Complete event plan built in Notion: run sheet, RSVP tracking, budget, risks | Notion |
+| 07 | [Renewable energy cost benchmark](07-energy-cost-benchmark/) | Cost control (energy) | Solar PV, onshore wind and battery storage costs in Germany from real Fraunhofer ISE and IRENA data: CAPEX per MW after inflation, cost per kWh (LCOE) model, sensitivity, quote checker | Excel, Python |
 
 **How to look at the projects:** click a project folder to read its summary and see the charts. Excel files open with the "Download raw file" button.
 
-**How the projects connect:** in project 02, controlling finds that one café branch lost 10% of its customers. Project 04 is the marketing campaign that wins them back, measured with the same numbers. Projects 05 and 06 show how I plan community events from idea to evaluation. Projects 01 and 03 apply data analysis to real public datasets.
+**How the projects connect:** in project 02, controlling finds that one café branch lost 10% of its customers. Project 04 is the marketing campaign that wins them back, measured with the same numbers. Projects 05 and 06 show how I plan community events from idea to evaluation. Projects 01 and 03 apply data analysis to real public datasets, and project 07 uses real public cost studies to benchmark renewable energy projects.
 
 ## Certificates
 - Financial Markets (with honors), Yale University via Coursera, 08/2022 – [verify](https://coursera.org/verify/XU7CKVP357AQ)
@@ -32,7 +33,7 @@ Available **20 hours a week from January 2027** · English C1 · German B1 in pr
 
 ## Skills
 **Marketing & events:** marketing communication · consumer behaviour · social media content planning · campaign KPIs & A/B testing · event planning, budgeting & risk management · community building
-**Controlling & finance:** budget vs. actual analysis · variance analysis · KPI reporting · cost accounting · break-even analysis · financial markets
+**Controlling & finance:** budget vs. actual analysis · variance analysis · cost benchmarking & LCOE · KPI reporting · cost accounting · break-even analysis · financial markets
 **Tools:** Excel (SUMIFS, conditional formatting, charts) · Python (pandas, matplotlib, scikit-learn) · Notion · MS Office · Canva and CapCut (currently learning) · AI tools (Claude)
 
 ---
