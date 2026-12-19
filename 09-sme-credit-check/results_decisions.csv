@@ -1,0 +1,21 @@
+ID,Business,size,trend,cv,margin,neg,miss,debt,Score,Band,KYC,KnockOut,Decision,Requested,Offer,Issues
+B01,Café Lindenblüte UG,28361.1133,0.0716,0.0604,0.1617,0,0,0.0,95,A,Pass,,Approve,25000,25000.0,
+B02,Spätkauf Am Ufer,17148.3817,0.09,0.0628,0.0441,0,0,0.0,85,A,Pass,,Approve,10000,10000.0,
+B03,Fahrradwerk Kreuzberg GmbH,40712.965,-0.2656,0.2043,0.0292,0,0,0.0221,70,B,Pass,,Approve,30000,30000.0,
+B04,Nordlicht Naturkosmetik GmbH,58371.9183,0.1987,0.1269,0.1284,0,0,0.0,100,A,Pass,,Approve,60000,58000.0,
+B05,Pixelbrot Studio GbR,20173.8033,0.0617,0.5453,-0.0728,6,1,0.0,45,D,Pass,,Refer,20000,0.0,
+B06,Bäckerei Aydın,31210.225,0.0478,0.0384,0.0893,0,0,0.0,85,A,Refer,,Refer,15000,0.0,Address differs from register
+B07,Lotus Thai Imbiss UG,16549.82,-0.153,0.1354,-0.2048,6,4,0.0393,30,E,Pass,4 missed payments,Decline,15000,0.0,
+B08,Kiez Kids Spielwaren GmbH,28880.2367,0.5467,0.2684,0.1257,0,0,0.0,90,A,Pass,,Approve,35000,28500.0,
+B09,Sauber & Co Gebäudereinigung GmbH,60698.8633,0.0425,0.0449,0.0441,0,0,0.0741,85,A,Pass,,Approve,40000,40000.0,
+B10,Vinyl Vault Records,8466.9733,0.0485,0.1094,-0.1819,5,2,0.0,45,D,Refer,,Refer,8000,0.0,Account holder ≠ business
+B11,Urban Roots Gartenbau GmbH,47449.4133,-0.3055,0.2623,0.0337,0,0,0.0316,75,B,Pass,,Approve,25000,25000.0,
+B12,Blitz Kurier UG,34665.58,0.0615,0.0558,0.0931,0,0,0.0,90,A,Refer,,Refer,20000,0.0,No transparency register entry; 1 beneficial owner(s) not verified
+B13,Atelier Lindqvist Mode GmbH,21098.2983,0.1517,0.0869,-0.0672,4,1,0.0,60,C,Refer,,Refer,30000,0.0,Statement does not reconcile
+B14,TechFix Repair Hub GmbH,29740.6817,0.0282,0.0191,0.1165,0,0,0.0,90,A,Refer,,Refer,20000,0.0,Potential match in sanctions/PEP screening
+B15,Glow Beauty Lounge UG,12460.2417,-0.1145,0.0914,-0.1256,4,1,0.0321,45,D,Fail,,Decline,12000,0.0,Company in liquidation
+B16,Brauerei Wolkenbruch GmbH,61899.9867,-0.1188,0.0911,0.1058,0,0,0.0,90,A,Pass,,Approve,120000,61500.0,
+B17,Yoga Raum Prenzlberg,17019.2567,0.0897,0.0629,0.1368,0,0,0.0,90,A,Refer,,Refer,10000,0.0,ID expired
+B18,FreshBox Meal Prep GmbH,29207.5983,-0.1756,0.1226,-0.2266,1,3,0.0856,35,E,Refer,,Decline,45000,0.0,Stated revenue 78% above bank data
+B19,Haus & Hof Handwerk GmbH,42351.7383,0.0061,0.1732,0.0593,0,0,0.026,85,A,Refer,,Refer,30000,0.0,Owner shares ≠ 100%
+B20,Nomad Coffee Roasters GmbH,16335.1633,0.4233,0.2299,0.1867,0,0,0.0,85,A,Pass,Trading < 12 months,Decline,25000,0.0,
