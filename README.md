@@ -1,6 +1,6 @@
-# Anju Jacob – Portfolio: Marketing, Events & Controlling
+# Anju Jacob – Portfolio: Marketing, Events, Controlling & HR
 
-M.Sc. International Business Administration student at Europa-Universität Viadrina, looking for an **English-speaking working student role (Werkstudentin) in marketing, events & community, or controlling** in Berlin or remote.
+M.Sc. International Business Administration student at Europa-Universität Viadrina, looking for an **English-speaking working student role (Werkstudentin) in marketing, events & community, controlling or HR administration** in Berlin or remote.
 Available **20 hours a week from January 2027** · English C1 · German B1 in progress 
 
 [LinkedIn](https://www.linkedin.com/in/anju-jacob-events) · anjujacob812001@gmail.com
@@ -18,10 +18,11 @@ Available **20 hours a week from January 2027** · English C1 · German B1 in pr
 | 05 | ["Connect Berlin" networking night](05-events-networking-night/) | Events & community | 120-guest event: Gantt plan, budget, run sheet, risk register, sponsor packages, NPS survey analysis | Excel, Python |
 | 06 | [AI community meetup – event plan](06-ai-meetup-notion-event-plan/) | Events & community | Complete event plan built in Notion: run sheet, RSVP tracking, budget, risks | Notion |
 | 07 | [Renewable energy cost benchmark](07-energy-cost-benchmark/) | Cost control (energy) | Solar PV, onshore wind and battery storage costs in Germany from real Fraunhofer ISE and IRENA data: CAPEX per MW after inflation, cost per kWh (LCOE) model, sensitivity, quote checker | Excel, Python |
+| 08 | [HR admin dashboard](08-hr-admin-dashboard/) | HR administration | 50-person Berlin start-up: employee master data, onboarding/offboarding checklists, absence and holiday tracking, payroll-data prep with Minijob, minimum-wage and working-student checks, HR KPIs (headcount, turnover, sick rate, time to hire) | Excel, Python |
 
 **How to look at the projects:** click a project folder to read its summary and see the charts. Excel files open with the "Download raw file" button.
 
-**How the projects connect:** in project 02, controlling finds that one café branch lost 10% of its customers. Project 04 is the marketing campaign that wins them back, measured with the same numbers. Projects 05 and 06 show how I plan community events from idea to evaluation. Projects 01 and 03 apply data analysis to real public datasets, and project 07 uses real public cost studies to benchmark renewable energy projects.
+**How the projects connect:** in project 02, controlling finds that one café branch lost 10% of its customers. Project 04 is the marketing campaign that wins them back, measured with the same numbers. Projects 05 and 06 show how I plan community events from idea to evaluation. Projects 01 and 03 apply data analysis to real public datasets, project 07 uses real public cost studies to benchmark renewable energy projects, and project 08 shows the HR admin side: clean employee data, checklists and payroll prep.
 
 ## Certificates
 - Financial Markets (with honors), Yale University via Coursera, 08/2022 – [verify](https://coursera.org/verify/XU7CKVP357AQ)
@@ -34,7 +35,8 @@ Available **20 hours a week from January 2027** · English C1 · German B1 in pr
 ## Skills
 **Marketing & events:** marketing communication · consumer behaviour · social media content planning · campaign KPIs & A/B testing · event planning, budgeting & risk management · community building
 **Controlling & finance:** budget vs. actual analysis · variance analysis · cost benchmarking & LCOE · KPI reporting · cost accounting · break-even analysis · financial markets
+**HR administration:** employee master data · onboarding & offboarding · absence and holiday tracking · payroll data prep · HR KPIs · German basics: Minijob, Werkstudent 20-hour rule, minimum wage, sick notes (eAU)
 **Tools:** Excel (SUMIFS, conditional formatting, charts) · Python (pandas, matplotlib, scikit-learn) · Notion · MS Office · Canva and CapCut (currently learning) · AI tools (Claude)
 
 ---
-<sub>Data notes: projects 01, 03 and 07 use real public data. Projects 02, 04 and 05 use fictional businesses and simulated data, built to practise real controlling, marketing and event methods. Built with support from Claude (AI assistant).</sub>
+<sub>Data notes: projects 01, 03 and 07 use real public data. Projects 02, 04, 05 and 08 use fictional businesses and simulated data, built to practise real controlling, marketing, event and HR methods. Built with support from Claude (AI assistant).</sub>
