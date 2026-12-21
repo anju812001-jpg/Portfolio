@@ -1,0 +1,65 @@
+{
+  "applicants": 120,
+  "active": 31,
+  "blockers": 17,
+  "actions": 51,
+  "on_track": 33,
+  "closed": 19,
+  "drafts": 19,
+  "flags": {
+    "Marked complete, document missing": 10,
+    "Documents to request": 23,
+    "Stuck > 7 days in a stage": 37,
+    "No contact > 3 days": 20,
+    "Bike / gear not ready": 2,
+    "Partner account pending": 11,
+    "Permit expired": 3,
+    "Permit ends \u2264 60 days": 6,
+    "Student permit > 20 h": 4
+  },
+  "funnel": [
+    [
+      "Applied",
+      120,
+      1,
+      0
+    ],
+    [
+      "Screened",
+      105,
+      0.875,
+      15
+    ],
+    [
+      "Documents complete",
+      77,
+      0.733,
+      28
+    ],
+    [
+      "Contract signed",
+      65,
+      0.844,
+      12
+    ],
+    [
+      "Partner account active",
+      47,
+      0.723,
+      18
+    ],
+    [
+      "First shift booked",
+      42,
+      0.894,
+      5
+    ],
+    [
+      "Active",
+      31,
+      0.738,
+      11
+    ]
+  ],
+  "lang_share_hi_ta_ml_en": 0.375
+}

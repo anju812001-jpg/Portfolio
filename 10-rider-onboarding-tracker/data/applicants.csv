@@ -1,0 +1,121 @@
+ID,Name,Email,Phone,City,Source,Language,Applied on,Stage,Stage since,Last stage,Last contact,Permit type,Permit valid until,Contract hours/week,ID checked,Tax ID,Social security no.,Health insurance,Bank details,Bike ready,Gear ready,First shift
+R0001,Vikram S.,applicant001@example.com,+49 1574 9850791,Berlin,Job board,Hindi,2026-12-10,Documents complete,2026-12-14,,2026-12-21,Not provided,,,Yes,Yes,Yes,Yes,Yes,No,No,
+R0002,Fatima M.,applicant002@example.com,+49 1512 8602219,Berlin,Referral,Hindi,2026-12-08,Active,2026-12-20,,2026-12-20,Residence permit,2028-11-10,30,Yes,Yes,Yes,Yes,Yes,Yes,Yes,2026-12-20
+R0003,Sana N.,applicant003@example.com,+49 1574 7472275,Berlin,Instagram ad,German,2026-12-08,Active,2026-12-21,,2026-12-21,Residence permit,2028-01-02,25,Yes,Yes,Yes,Yes,Yes,Yes,Yes,2026-12-21
+R0004,Karthik L.,applicant004@example.com,+49 1549 5123259,Berlin,Job board,Bengali,2026-12-06,Active,2026-12-18,,2026-12-20,Student permit,2027-06-04,20,Yes,Yes,Yes,Yes,Yes,Yes,Yes,2026-12-18
+R0005,Hana O.,applicant005@example.com,+49 1571 1963531,Cologne,Job board,German,2026-12-05,Active,2026-12-20,,2026-12-20,Residence permit,2027-12-20,25,Yes,Yes,Yes,Yes,Yes,Yes,Yes,2026-12-20
+R0006,Sofia L.,applicant006@example.com,+49 1557 8148478,Hamburg,Walk-in at hub,Hindi,2026-12-11,Active,2026-12-20,,2026-12-20,EU citizen,,25,Yes,Yes,Yes,Yes,Yes,Yes,Yes,2026-12-20
+R0007,Omar S.,applicant007@example.com,+49 1528 2591136,Berlin,Job board,Arabic,2026-12-12,Applied,2026-12-14,,2026-12-19,Student permit,2028-07-21,,No,Yes,Yes,Yes,Yes,No,No,
+R0008,Lena O.,applicant008@example.com,+49 1511 7503654,Hamburg,Job board,Bengali,2026-11-30,Active,2026-12-20,,2026-12-20,EU citizen,,20,Yes,Yes,Yes,Yes,Yes,Yes,Yes,2026-12-20
+R0009,Karthik K.,applicant009@example.com,+49 1575 6434527,Leipzig (new city),Job board,Turkish,2026-12-18,Applied,2026-12-20,,2026-12-21,Student permit,2028-04-15,,No,No,Yes,No,No,No,No,
+R0010,Joao N.,applicant010@example.com,+49 1576 9606828,Berlin,Instagram ad,German,2026-11-28,Rejected,2026-12-07,Contract signed,2026-12-21,Student permit,2028-03-03,20,Yes,Yes,Yes,Yes,Yes,No,No,
+R0011,Elif A.,applicant011@example.com,+49 1587 4622308,Cologne,Referral,Turkish,2026-11-23,Screened,2026-11-28,,2026-12-21,EU citizen,,,Yes,No,No,No,Yes,No,No,
+R0012,Marta R.,applicant012@example.com,+49 1560 3439768,Berlin,Job board,Urdu,2026-11-19,Partner account active,2026-12-09,,2026-12-20,EU citizen,,30,Yes,Yes,Yes,Yes,Yes,No,No,
+R0013,Vikram R.,applicant013@example.com,+49 1529 9506871,Berlin,Referral,German,2026-12-10,Screened,2026-12-12,,2026-12-17,Student permit,2027-08-25,,Yes,No,Yes,Yes,Yes,No,No,
+R0014,Kiran D.,applicant014@example.com,+49 1566 8543660,Berlin,Job board,Urdu,2026-12-03,First shift booked,2026-12-17,,2026-12-20,EU citizen,,30,Yes,Yes,Yes,Yes,Yes,Yes,Yes,2026-12-21
+R0015,Zara M.,applicant015@example.com,+49 1520 8311298,Leipzig (new city),Indeed,Turkish,2026-12-12,Active,2026-12-20,,2026-12-20,Residence permit,2028-06-18,40,Yes,Yes,Yes,Yes,Yes,Yes,Yes,2026-12-20
+R0016,Anil P.,applicant016@example.com,+49 1522 4184024,Berlin,Instagram ad,English,2026-11-20,First shift booked,2026-12-12,,2026-12-19,EU citizen,,20,Yes,Yes,Yes,Yes,Yes,No,Yes,2026-12-21
+R0017,Deepa B.,applicant017@example.com,+49 1574 1679104,Munich,Referral,Arabic,2026-12-06,Contract signed,2026-12-13,,2026-12-16,Student permit,2028-05-21,20,Yes,Yes,Yes,Yes,Yes,No,No,
+R0018,Sana K.,applicant018@example.com,+49 1555 3908348,Munich,Referral,Turkish,2026-11-22,Active,2026-12-18,,2026-12-21,Not provided,,40,Yes,Yes,Yes,Yes,Yes,Yes,Yes,2026-12-18
+R0019,Karthik S.,applicant019@example.com,+49 1555 7077033,Hamburg,Walk-in at hub,Tamil,2026-12-07,Contract signed,2026-12-14,,2026-12-21,Student permit,2027-12-07,20,Yes,Yes,Yes,Yes,Yes,No,No,
+R0020,Marta H.,applicant020@example.com,+49 1537 5243825,Berlin,Indeed,German,2026-12-07,Contract signed,2026-12-15,,2026-12-20,Student permit,2028-08-20,20,Yes,Yes,Yes,Yes,Yes,No,No,
+R0021,Zara R.,applicant021@example.com,+49 1583 8681691,Berlin,Job board,Turkish,2026-11-29,Active,2026-12-19,,2026-12-19,Not provided,,40,Yes,Yes,Yes,Yes,Yes,Yes,Yes,2026-12-19
+R0022,Meera O.,applicant022@example.com,+49 1525 4335138,Hamburg,Job board,Portuguese,2026-11-19,Screened,2026-11-25,,2026-12-21,Student permit,2027-03-18,,No,Yes,Yes,No,No,No,No,
+R0023,Leyla L.,applicant023@example.com,+49 1593 9767601,Berlin,Job board,English,2026-12-14,Screened,2026-12-15,,2026-12-18,Student permit,2028-04-21,,Yes,No,Yes,Yes,No,No,No,
+R0024,Sana S.,applicant024@example.com,+49 1554 7741508,Cologne,Referral,Hindi,2026-11-09,Active,2026-12-15,,2026-12-19,Residence permit,2028-06-03,30,Yes,Yes,Yes,Yes,Yes,Yes,Yes,2026-12-15
+R0025,Yusuf K.,applicant025@example.com,+49 1568 4131752,Berlin,Job board,English,2026-11-21,Active,2026-12-18,,2026-12-20,EU citizen,,30,Yes,Yes,Yes,Yes,Yes,Yes,Yes,2026-12-18
+R0026,Yusuf T.,applicant026@example.com,+49 1583 9731206,Munich,Indeed,Hindi,2026-12-13,Screened,2026-12-16,,2026-12-21,Student permit,2027-07-13,,No,No,No,No,Yes,No,No,
+R0027,Leyla A.,applicant027@example.com,+49 1594 9237277,Munich,Instagram ad,Bengali,2026-11-14,Active,2026-12-17,,2026-12-21,Student permit,2027-08-21,20,Yes,Yes,Yes,Yes,Yes,Yes,Yes,2026-12-17
+R0028,Vikram J.,applicant028@example.com,+49 1523 8945913,Berlin,Walk-in at hub,Turkish,2026-12-11,Documents complete,2026-12-14,,2026-12-21,EU citizen,,,Yes,Yes,Yes,Yes,Yes,No,No,
+R0029,Joao B.,applicant029@example.com,+49 1555 9865854,Cologne,Job board,Turkish,2026-12-19,Screened,2026-12-19,,2026-12-19,EU citizen,,,No,Yes,Yes,Yes,Yes,No,No,
+R0030,Kiran K.,applicant030@example.com,+49 1590 5578400,Leipzig (new city),Job board,Spanish,2026-11-09,Withdrawn,2026-11-09,Applied,2026-11-24,Residence permit,2028-06-26,,No,Yes,Yes,Yes,Yes,No,No,
+R0031,Omar P.,applicant031@example.com,+49 1559 1812039,Berlin,Job board,English,2026-11-26,Contract signed,2026-12-08,,2026-12-20,Student permit,2028-02-14,20,Yes,Yes,Yes,Yes,Yes,No,No,
+R0032,Bilal N.,applicant032@example.com,+49 1590 6244924,Leipzig (new city),Job board,German,2026-11-18,First shift booked,2026-12-13,,2026-12-18,Not provided,,20,Yes,Yes,Yes,Yes,Yes,Yes,Yes,2026-12-24
+R0033,Divya B.,applicant033@example.com,+49 1526 6410590,Munich,Job board,Bengali,2026-12-05,Active,2026-12-18,,2026-12-19,Student permit,,20,Yes,Yes,Yes,Yes,Yes,Yes,Yes,2026-12-18
+R0034,Fatima D.,applicant034@example.com,+49 1569 8732929,Munich,Walk-in at hub,English,2026-11-25,Active,2026-12-18,,2026-12-19,EU citizen,,40,Yes,Yes,Yes,Yes,Yes,Yes,Yes,2026-12-18
+R0035,Ravi H.,applicant035@example.com,+49 1518 8393469,Berlin,Instagram ad,Spanish,2026-11-15,Active,2026-12-15,,2026-12-21,Residence permit,2026-12-10,20,Yes,Yes,Yes,Yes,Yes,Yes,Yes,2026-12-15
+R0036,Imran J.,applicant036@example.com,+49 1524 7176851,Hamburg,Job board,English,2026-11-10,Screened,2026-11-15,,2026-12-18,Student permit,2028-06-24,,Yes,Yes,Yes,Yes,No,No,No,
+R0037,Yusuf H.,applicant037@example.com,+49 1532 9860002,Leipzig (new city),Job board,Malayalam,2026-11-08,Screened,2026-11-14,,2026-12-18,Residence permit,2027-07-24,,Yes,No,Yes,Yes,Yes,No,No,
+R0038,Divya P.,applicant038@example.com,+49 1591 4976662,Munich,Referral,Spanish,2026-11-18,Active,2026-12-18,,2026-12-18,Residence permit,2027-02-03,25,Yes,Yes,Yes,Yes,Yes,Yes,Yes,2026-12-18
+R0039,Tariq D.,applicant039@example.com,+49 1539 2001155,Munich,Job board,Malayalam,2026-12-02,Documents complete,2026-12-09,,2026-12-19,Student permit,2028-09-05,,Yes,Yes,Yes,Yes,Yes,No,No,
+R0040,Sami V.,applicant040@example.com,+49 1582 4057012,Berlin,Instagram ad,Portuguese,2026-12-09,Withdrawn,2026-12-10,Screened,2026-12-21,EU citizen,,,Yes,Yes,Yes,Yes,Yes,No,No,
+R0041,Mehmet M.,applicant041@example.com,+49 1558 6655204,Hamburg,Indeed,Hindi,2026-11-09,Screened,2026-11-16,,2026-12-20,Student permit,2027-06-02,,Yes,No,Yes,No,No,No,No,
+R0042,Tariq L.,applicant042@example.com,+49 1589 1956800,Hamburg,Referral,English,2026-11-17,Applied,2026-11-19,,2026-12-21,Residence permit,2028-01-26,,No,No,Yes,No,Yes,No,No,
+R0043,Joao K.,applicant043@example.com,+49 1590 2513455,Leipzig (new city),Job board,English,2026-11-15,Active,2026-12-17,,2026-12-19,Student permit,2027-06-13,20,Yes,Yes,Yes,Yes,Yes,Yes,Yes,2026-12-17
+R0044,Chloe P.,applicant044@example.com,+49 1575 7707814,Hamburg,Walk-in at hub,Turkish,2026-11-26,Screened,2026-11-29,,2026-12-21,EU citizen,,,Yes,No,Yes,No,No,No,No,
+R0045,Karthik J.,applicant045@example.com,+49 1535 2857454,Leipzig (new city),Job board,English,2026-11-19,Withdrawn,2026-11-24,Screened,2026-12-20,Student permit,2027-06-26,,Yes,Yes,No,No,No,No,No,
+R0046,Divya D.,applicant046@example.com,+49 1559 6285400,Leipzig (new city),Instagram ad,Turkish,2026-12-05,Active,2026-12-19,,2026-12-19,Student permit,,20,Yes,Yes,Yes,Yes,Yes,Yes,Yes,2026-12-19
+R0047,Aisha M.,applicant047@example.com,+49 1543 8256698,Munich,Indeed,Bengali,2026-11-30,First shift booked,2026-12-15,,2026-12-19,Residence permit,2027-08-28,25,Yes,Yes,Yes,Yes,Yes,Yes,Yes,2026-12-27
+R0048,Zara S.,applicant048@example.com,+49 1510 9897460,Berlin,Walk-in at hub,Malayalam,2026-11-10,Screened,2026-11-17,,2026-12-20,Student permit,2028-09-24,,Yes,Yes,No,Yes,No,No,No,
+R0049,Ana R.,applicant049@example.com,+49 1556 7472137,Berlin,Indeed,Arabic,2026-11-14,Active,2026-12-17,,2026-12-19,Student permit,2027-10-18,20,Yes,Yes,Yes,Yes,Yes,Yes,Yes,2026-12-17
+R0050,Mateo K.,applicant050@example.com,+49 1568 3630419,Hamburg,Instagram ad,Portuguese,2026-12-05,Partner account active,2026-12-16,,2026-12-19,Residence permit,,20,Yes,Yes,Yes,Yes,Yes,No,No,
+R0051,Aisha R.,applicant051@example.com,+49 1541 6119965,Hamburg,Referral,English,2026-11-17,Contract signed,2026-12-01,,2026-12-18,Residence permit,2028-02-10,30,Yes,Yes,Yes,Yes,Yes,No,No,
+R0052,Sofia O.,applicant052@example.com,+49 1567 5899813,Hamburg,Walk-in at hub,Hindi,2026-11-23,Active,2026-12-17,,2026-12-20,Student permit,2028-04-16,25,Yes,Yes,Yes,Yes,Yes,Yes,Yes,2026-12-17
+R0053,Emeka R.,applicant053@example.com,+49 1567 2924269,Cologne,Indeed,Turkish,2026-11-17,Rejected,2026-11-28,Documents complete,2026-12-15,Residence permit,2026-12-22,,Yes,Yes,Yes,Yes,Yes,No,No,
+R0054,Omar N.,applicant054@example.com,+49 1597 8222641,Leipzig (new city),Job board,Bengali,2026-11-11,Applied,2026-11-11,,2026-12-21,Student permit,2028-10-26,,No,No,No,No,Yes,No,No,
+R0055,Divya P.,applicant055@example.com,+49 1567 8076093,Berlin,Referral,Hindi,2026-12-08,Partner account active,2026-12-17,,2026-12-20,Residence permit,2028-01-10,30,Yes,Yes,Yes,Yes,Yes,No,No,
+R0056,Sana K.,applicant056@example.com,+49 1529 6687443,Hamburg,Instagram ad,Portuguese,2026-12-06,First shift booked,2026-12-18,,2026-12-21,Residence permit,2027-01-07,40,Yes,Yes,Yes,Yes,Yes,Yes,Yes,2026-12-21
+R0057,Sofia K.,applicant057@example.com,+49 1556 2256219,Hamburg,Job board,Hindi,2026-12-14,Withdrawn,2026-12-17,Screened,2026-12-18,Residence permit,2027-08-23,,Yes,No,Yes,Yes,Yes,No,No,
+R0058,Ali D.,applicant058@example.com,+49 1563 1390076,Munich,Job board,Urdu,2026-11-20,Screened,2026-11-25,,2026-11-27,EU citizen,,,Yes,No,Yes,No,No,No,No,
+R0059,Lucas M.,applicant059@example.com,+49 1539 1060763,Munich,Referral,Malayalam,2026-12-06,Rejected,2026-12-13,Contract signed,2026-12-19,Student permit,2027-09-02,20,Yes,Yes,Yes,Yes,Yes,No,No,
+R0060,Omar T.,applicant060@example.com,+49 1513 5146482,Hamburg,Indeed,Bengali,2026-11-18,Applied,2026-11-18,,2026-12-07,Residence permit,,,Yes,No,Yes,No,Yes,No,No,
+R0061,Priya V.,applicant061@example.com,+49 1541 7891632,Hamburg,Job board,English,2026-12-05,Withdrawn,2026-12-11,Documents complete,2026-12-13,Student permit,2028-04-15,,Yes,Yes,Yes,Yes,Yes,No,No,
+R0062,Ravi H.,applicant062@example.com,+49 1533 5856793,Munich,Job board,Arabic,2026-11-08,Screened,2026-11-15,,2026-11-17,Residence permit,2026-12-09,,No,No,No,No,Yes,No,No,
+R0063,Vikram N.,applicant063@example.com,+49 1569 5772729,Hamburg,Job board,German,2026-11-30,First shift booked,2026-12-15,,2026-12-18,Residence permit,2027-03-14,30,Yes,Yes,Yes,Yes,Yes,Yes,Yes,2026-12-21
+R0064,Lucas D.,applicant064@example.com,+49 1535 9942028,Leipzig (new city),Indeed,Arabic,2026-11-09,Screened,2026-11-16,,2026-12-18,Student permit,2027-05-10,,Yes,Yes,No,Yes,Yes,No,No,
+R0065,Ali D.,applicant065@example.com,+49 1539 1178956,Hamburg,Walk-in at hub,English,2026-12-06,Documents complete,2026-12-10,,2026-12-18,Student permit,2027-04-13,,Yes,Yes,Yes,Yes,Yes,No,No,
+R0066,Chloe N.,applicant066@example.com,+49 1539 5000582,Leipzig (new city),Job board,Bengali,2026-11-22,Rejected,2026-11-22,Applied,2026-12-11,Student permit,2028-05-17,,Yes,No,No,No,Yes,No,No,
+R0067,Mateo P.,applicant067@example.com,+49 1573 1692220,Leipzig (new city),Indeed,English,2026-11-09,Active,2026-12-17,,2026-12-19,Student permit,2028-10-13,20,Yes,Yes,Yes,Yes,Yes,Yes,Yes,2026-12-17
+R0068,Anil V.,applicant068@example.com,+49 1558 1377314,Munich,Instagram ad,English,2026-11-16,Withdrawn,2026-12-01,Contract signed,2026-12-18,Residence permit,,20,Yes,Yes,Yes,Yes,Yes,No,No,
+R0069,Anil K.,applicant069@example.com,+49 1513 4212337,Hamburg,Walk-in at hub,English,2026-12-09,Active,2026-12-20,,2026-12-20,Student permit,2027-11-18,20,Yes,Yes,Yes,Yes,Yes,Yes,Yes,2026-12-20
+R0070,Mehmet S.,applicant070@example.com,+49 1580 2672187,Berlin,Indeed,Urdu,2026-11-06,Active,2026-12-16,,2026-12-20,Student permit,2027-01-30,20,Yes,Yes,Yes,Yes,Yes,Yes,Yes,2026-12-16
+R0071,Vikram L.,applicant071@example.com,+49 1511 1873284,Leipzig (new city),Job board,Urdu,2026-11-11,Contract signed,2026-11-28,,2026-12-18,Student permit,,25,Yes,Yes,Yes,Yes,Yes,No,No,
+R0072,Zara T.,applicant072@example.com,+49 1596 2849329,Leipzig (new city),Indeed,German,2026-11-17,Screened,2026-11-22,,2026-12-08,Residence permit,2028-09-09,,Yes,No,Yes,Yes,Yes,No,No,
+R0073,Anil J.,applicant073@example.com,+49 1551 2626382,Hamburg,Walk-in at hub,Arabic,2026-12-03,Documents complete,2026-12-08,,2026-12-20,Student permit,2027-11-18,,Yes,Yes,Yes,Yes,Yes,No,No,
+R0074,Aisha B.,applicant074@example.com,+49 1544 1517804,Munich,Indeed,Tamil,2026-12-13,Partner account active,2026-12-19,,2026-12-19,Residence permit,2028-05-11,30,Yes,Yes,Yes,Yes,Yes,No,No,
+R0075,Ines V.,applicant075@example.com,+49 1527 6947732,Hamburg,Job board,German,2026-12-08,Screened,2026-12-11,,2026-12-14,Residence permit,2027-12-26,,No,No,No,Yes,Yes,No,No,
+R0076,Marta B.,applicant076@example.com,+49 1566 2243214,Hamburg,Referral,English,2026-11-29,Withdrawn,2026-12-02,Screened,2026-12-18,Student permit,2028-09-27,,No,No,Yes,Yes,Yes,No,No,
+R0077,Hana R.,applicant077@example.com,+49 1545 4369694,Berlin,Indeed,Turkish,2026-11-26,Screened,2026-11-29,,2026-12-06,EU citizen,,,Yes,Yes,No,Yes,No,No,No,
+R0078,Bilal J.,applicant078@example.com,+49 1530 9074521,Hamburg,Indeed,Arabic,2026-11-17,Screened,2026-11-23,,2026-12-06,Student permit,2027-01-01,,Yes,No,No,Yes,No,No,No,
+R0079,Meera O.,applicant079@example.com,+49 1582 1427830,Hamburg,Job board,German,2026-11-14,Active,2026-12-17,,2026-12-19,Student permit,2026-12-04,25,Yes,Yes,Yes,Yes,Yes,Yes,Yes,2026-12-17
+R0080,Ana B.,applicant080@example.com,+49 1553 4244940,Hamburg,Instagram ad,German,2026-11-21,Contract signed,2026-12-05,,2026-12-17,Residence permit,2027-01-17,20,Yes,Yes,No,Yes,Yes,No,No,
+R0081,Mateo V.,applicant081@example.com,+49 1534 6230732,Munich,Indeed,Hindi,2026-11-06,Applied,2026-11-08,,2026-12-11,Residence permit,2027-05-23,,Yes,No,No,No,Yes,No,No,
+R0082,Sofia B.,applicant082@example.com,+49 1549 4106524,Berlin,Instagram ad,Bengali,2026-11-19,Screened,2026-11-24,,2026-12-11,Student permit,2027-03-30,,Yes,No,Yes,No,Yes,No,No,
+R0083,Hana V.,applicant083@example.com,+49 1526 5121457,Berlin,Referral,Urdu,2026-11-17,Contract signed,2026-12-01,,2026-12-21,Residence permit,2027-06-03,40,Yes,Yes,Yes,Yes,Yes,No,No,
+R0084,Rahul K.,applicant084@example.com,+49 1599 1377275,Berlin,Job board,Tamil,2026-11-17,Withdrawn,2026-11-23,Screened,2026-11-28,Student permit,,,Yes,Yes,Yes,Yes,Yes,No,No,
+R0085,Kiran H.,applicant085@example.com,+49 1535 9522104,Cologne,Referral,Spanish,2026-11-29,Applied,2026-11-29,,2026-12-11,EU citizen,,,No,Yes,No,Yes,Yes,No,No,
+R0086,Yusuf P.,applicant086@example.com,+49 1579 1823012,Cologne,Walk-in at hub,English,2026-11-27,Active,2026-12-18,,2026-12-20,Student permit,2027-03-17,20,Yes,Yes,Yes,Yes,Yes,Yes,Yes,2026-12-18
+R0087,Priya O.,applicant087@example.com,+49 1577 7123619,Berlin,Job board,Turkish,2026-12-03,Screened,2026-12-06,,2026-12-16,Student permit,2027-09-09,,Yes,Yes,No,No,Yes,No,No,
+R0088,Bilal J.,applicant088@example.com,+49 1566 8206680,Berlin,Indeed,Portuguese,2026-11-22,Active,2026-12-17,,2026-12-19,Residence permit,2028-02-18,20,Yes,Yes,Yes,Yes,Yes,Yes,Yes,2026-12-17
+R0089,Leyla T.,applicant089@example.com,+49 1541 7209236,Berlin,Referral,English,2026-11-24,Applied,2026-11-24,,2026-12-14,Student permit,2027-07-30,,No,No,Yes,No,Yes,No,No,
+R0090,Hana J.,applicant090@example.com,+49 1512 8764920,Hamburg,Referral,Arabic,2026-11-13,Rejected,2026-11-29,Contract signed,2026-11-29,EU citizen,,20,Yes,Yes,Yes,Yes,Yes,No,No,
+R0091,Sami V.,applicant091@example.com,+49 1543 4814558,Berlin,Indeed,English,2026-12-04,Active,2026-12-20,,2026-12-21,EU citizen,,25,Yes,Yes,Yes,Yes,Yes,Yes,Yes,2026-12-20
+R0092,Kiran P.,applicant092@example.com,+49 1573 8250904,Cologne,Job board,Arabic,2026-11-24,First shift booked,2026-12-13,,2026-12-18,Residence permit,2028-08-06,30,Yes,Yes,Yes,Yes,Yes,Yes,Yes,2026-12-25
+R0093,Imran N.,applicant093@example.com,+49 1593 1534411,Berlin,Indeed,Urdu,2026-11-20,Contract signed,2026-12-03,,2026-12-05,Residence permit,2027-06-08,20,Yes,Yes,Yes,Yes,Yes,No,No,
+R0094,Sana M.,applicant094@example.com,+49 1579 7047174,Berlin,Job board,Urdu,2026-11-07,First shift booked,2026-12-08,,2026-12-19,Student permit,2028-05-08,25,Yes,Yes,Yes,Yes,Yes,Yes,Yes,2026-12-27
+R0095,Elif B.,applicant095@example.com,+49 1549 4678023,Leipzig (new city),Job board,Hindi,2026-12-12,Active,2026-12-20,,2026-12-20,Residence permit,2028-03-20,25,Yes,Yes,Yes,Yes,Yes,Yes,Yes,2026-12-20
+R0096,Ines A.,applicant096@example.com,+49 1520 1722309,Hamburg,Walk-in at hub,Urdu,2026-11-22,Partner account active,2026-12-10,,2026-12-19,EU citizen,,25,Yes,Yes,Yes,Yes,Yes,No,No,
+R0097,Sofia N.,applicant097@example.com,+49 1514 5612776,Leipzig (new city),Instagram ad,German,2026-11-21,Rejected,2026-12-04,Contract signed,2026-12-19,Residence permit,2027-12-12,30,Yes,Yes,Yes,Yes,Yes,No,No,
+R0098,Lucas S.,applicant098@example.com,+49 1528 8698930,Leipzig (new city),Instagram ad,Portuguese,2026-11-19,Contract signed,2026-12-03,,2026-12-19,EU citizen,,30,Yes,Yes,Yes,Yes,Yes,No,No,
+R0099,Tariq H.,applicant099@example.com,+49 1573 2486267,Hamburg,Job board,Urdu,2026-11-08,First shift booked,2026-12-10,,2026-12-13,Residence permit,2028-07-26,40,Yes,Yes,Yes,Yes,Yes,Yes,No,2026-12-23
+R0100,Mateo N.,applicant100@example.com,+49 1533 6341478,Berlin,Indeed,English,2026-12-16,Documents complete,2026-12-19,,2026-12-21,Not provided,,,Yes,Yes,Yes,Yes,Yes,No,No,
+R0101,Divya A.,applicant101@example.com,+49 1524 6352597,Cologne,Indeed,German,2026-11-15,Withdrawn,2026-11-27,Documents complete,2026-12-11,Student permit,2027-09-13,,Yes,Yes,Yes,Yes,Yes,No,No,
+R0102,Sofia R.,applicant102@example.com,+49 1554 2348833,Berlin,Instagram ad,Hindi,2026-12-06,Active,2026-12-18,,2026-12-19,EU citizen,,40,Yes,Yes,Yes,Yes,Yes,Yes,Yes,2026-12-18
+R0103,Nina O.,applicant103@example.com,+49 1510 8875193,Munich,Referral,Hindi,2026-12-05,Applied,2026-12-07,,2026-12-19,EU citizen,,,No,No,No,No,No,No,No,
+R0104,Yusuf L.,applicant104@example.com,+49 1582 9510196,Munich,Job board,Hindi,2026-12-09,Applied,2026-12-09,,2026-12-18,Student permit,2027-04-01,,No,Yes,Yes,No,No,No,No,
+R0105,Sana B.,applicant105@example.com,+49 1591 5268864,Cologne,Job board,Urdu,2026-11-16,Active,2026-12-16,,2026-12-18,Student permit,2027-03-29,20,Yes,Yes,Yes,Yes,Yes,Yes,Yes,2026-12-16
+R0106,Lena O.,applicant106@example.com,+49 1518 8950736,Munich,Indeed,Urdu,2026-11-20,Withdrawn,2026-11-29,Documents complete,2026-11-30,Residence permit,2027-11-14,,Yes,Yes,Yes,Yes,Yes,No,No,
+R0107,Aisha K.,applicant107@example.com,+49 1597 4586839,Hamburg,Job board,Turkish,2026-11-13,Contract signed,2026-12-01,,2026-12-20,EU citizen,,25,Yes,Yes,Yes,Yes,Yes,No,No,
+R0108,Tariq B.,applicant108@example.com,+49 1540 4869860,Berlin,Referral,Urdu,2026-11-07,Documents complete,2026-11-19,,2026-12-15,EU citizen,,,Yes,Yes,Yes,Yes,Yes,No,No,
+R0109,Mateo K.,applicant109@example.com,+49 1531 6582112,Munich,Walk-in at hub,German,2026-12-01,Documents complete,2026-12-06,,2026-12-16,Residence permit,2028-01-02,,Yes,Yes,Yes,Yes,Yes,No,No,
+R0110,Aisha P.,applicant110@example.com,+49 1591 1396471,Berlin,Walk-in at hub,Arabic,2026-11-08,First shift booked,2026-12-08,,2026-12-20,Student permit,2028-03-23,20,Yes,Yes,Yes,Yes,Yes,Yes,Yes,2026-12-24
+R0111,Vikram P.,applicant111@example.com,+49 1591 8581721,Cologne,Job board,Hindi,2026-12-15,Rejected,2026-12-19,Contract signed,2026-12-19,Student permit,2028-03-29,20,Yes,Yes,Yes,Yes,Yes,No,No,
+R0112,Imran R.,applicant112@example.com,+49 1570 6452249,Berlin,Job board,Spanish,2026-12-03,Screened,2026-12-07,,2026-12-19,Residence permit,2027-08-31,,Yes,No,Yes,Yes,No,No,No,
+R0113,Pedro T.,applicant113@example.com,+49 1561 3917593,Berlin,Indeed,Turkish,2026-11-23,First shift booked,2026-12-13,,2026-12-20,Student permit,2028-10-17,20,Yes,Yes,Yes,Yes,Yes,Yes,Yes,2026-12-21
+R0114,Fatima K.,applicant114@example.com,+49 1580 8707086,Leipzig (new city),Instagram ad,Arabic,2026-11-15,Rejected,2026-11-16,Applied,2026-12-18,Residence permit,2027-08-15,,Yes,Yes,No,No,No,No,No,
+R0115,Sofia V.,applicant115@example.com,+49 1539 6815250,Hamburg,Job board,Arabic,2026-11-29,Screened,2026-12-03,,2026-12-12,EU citizen,,,Yes,Yes,Yes,No,No,No,No,
+R0116,Leyla N.,applicant116@example.com,+49 1535 2696513,Berlin,Job board,Arabic,2026-11-27,Applied,2026-11-28,,2026-12-18,Student permit,2028-07-29,,No,No,No,No,No,No,No,
+R0117,Vikram A.,applicant117@example.com,+49 1554 9470344,Cologne,Job board,English,2026-11-26,Active,2026-12-17,,2026-12-17,EU citizen,,25,Yes,Yes,Yes,Yes,Yes,Yes,Yes,2026-12-17
+R0118,Kwame N.,applicant118@example.com,+49 1542 8355521,Munich,Indeed,German,2026-11-21,Applied,2026-11-23,,2026-12-18,Student permit,2027-01-18,,No,Yes,Yes,Yes,No,No,No,
+R0119,Mehmet D.,applicant119@example.com,+49 1578 8139146,Leipzig (new city),Job board,Hindi,2026-11-20,Withdrawn,2026-12-05,Contract signed,2026-12-11,Student permit,2027-04-06,25,Yes,Yes,Yes,Yes,Yes,No,No,
+R0120,Omar A.,applicant120@example.com,+49 1511 1276758,Berlin,Job board,English,2026-11-23,Screened,2026-11-28,,2026-12-18,Residence permit,2028-07-17,,Yes,No,No,Yes,No,No,No,
