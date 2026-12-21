@@ -1,0 +1,11 @@
+GPU CLOUD UNIT ECONOMICS – one NVIDIA B200 server (8 GPUs), base case
+Investment per server: USD 477,250
+Year-1 blended price: USD 9.68 per GPU-hour, billed GPU-hours 49,056
+Year-1 revenue USD 474,764, EBITDA USD 367,354 (77%), EBIT USD 248,041
+Cost per billed GPU-hour: depr 2.43, power 0.62, colo 0.60, ops 0.97 = 4.62 USD
+Break-even utilisation (EBIT=0): 29.4%; cash break-even: 9.8%
+4-year NPV per server at 12%: USD 328,401; IRR 48%; payback in year 2
+Cluster of 64 servers (512 GPUs): investment USD 30,544,000, year-1 revenue USD 30,384,894, NPV USD 21,017,668
+Scenarios (price decline per year): Prices fall 10% a year: NPV 473,093, IRR 58%; Base: 20% a year: NPV 328,401, IRR 48%; Prices fall 35% a year: NPV 146,698, IRR 32%
+At USD 7.00 (cheapest B200 on-demand) and 70% utilisation: NPV 55,097, break-even utilisation 41%
+At 50% utilisation and base price: NPV 46,204
